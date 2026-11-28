@@ -1,0 +1,5 @@
+name: "ecommerce_image"
+title: "Ecommerce Image"
+description: "Turn one Temu / Amazon product link or photo into a ready-to-list image set: 1 white-background main image, 1 size chart, and 4 lifestyle scenes. Lock the product identity and listed ratio first, replicate it, then cut the replicated product out on white. Alias: 电商出图."
+category: "Creation"
+include_in_prompt: true
