@@ -333,7 +333,7 @@ Square 1:1, product occupies about 45% of the frame, no people, no face, no extr
 
 ### 例子 1：棕色烘焙印花布收纳箱（定版例子，现行对比图 v24）
 
-![烘焙收纳箱复刻前后对比，左为原图，右为复刻版](assets/baking-box-before-after-v24.png)
+![烘焙收纳箱复刻前后对比，左为原图，右为复刻版](assets/baking-box-before-after.png)
 
 商品页标 35×25×25cm，正面长:高 1.4:1，棕色牛津布面、黑色金属拉链和提手，正面、盖面、侧面三面都印 `Baking TOOLS` 和蛋糕、曲奇、马卡龙图案。
 
@@ -345,7 +345,7 @@ Square 1:1, product occupies about 45% of the frame, no people, no face, no extr
 
 ### 例子 2：米白冬日印花布收纳箱
 
-![冬日印花收纳箱复刻前后对比，左为原图，右为复刻版](assets/winter-box-before-after-v5.png)
+![冬日印花收纳箱复刻前后对比，左为原图，右为复刻版](assets/winter-box-before-after.png)
 
 商品页标 35×25×25cm，正面长:高 1.4:1，米白布面、黑色拉链和提手，正面和盖面印三行红色大字 `SCARVES • GLOVES • HATS`，图案是帽子、手套、围巾、雪花、冬青，铺满箱面。
 
